@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshEat - Premium Restaurant Template</title>
+    
+    <!-- CSS Links -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.2.0/swiper-bundle.min.css">
+    <link rel="stylesheet" href="master.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="animation-preloader">
+            <div class="spinner"></div>
+            <div class="txt-loading">
+                <span data-text-preloader="F" class="letters-loading">F</span>
+                <span data-text-preloader="R" class="letters-loading">R</span>
+                <span data-text-preloader="E" class="letters-loading">E</span>
+                <span data-text-preloader="S" class="letters-loading">S</span>
+                <span data-text-preloader="H" class="letters-loading">H</span>
+                <span data-text-preloader="E" class="letters-loading">E</span>
+                <span data-text-preloader="A" class="letters-loading">A</span>
+                <span data-text-preloader="T" class="letters-loading">T</span>
+            </div>
+            <p class="text-center">Loading</p>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="back-top" class="back-to-top">
+        <i class="fa-regular fa-arrow-up"></i>
+    </button>
+
+    <!-- Header Section -->
+    <header class="header-section">
+        <div class="container-fluid">
+            <div class="main-header-wrapper">
+                <div class="logo-image">
+                    <a href="index.html">
+                        <img src="logo.jpg" style="max-height: 200px;padding-left: 15px;" alt="logo">
+                    </a>
+                </div>
+                <div class="main-header-items" style="padding: 0px;">
+                    <div class="header-top-wrapper">
+                        <span><i class="fa-regular fa-clock"></i> 09:00 am - 06:00 pm</span>
+                        <div class="social-icon d-flex align-items-center">
+                            <span>Follow Us:</span>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="mega-menu-wrapper">
+                        <div class="header-main">
+                           
+                            <div class="header-left">
+                                <div class="mean__menu-wrapper">
+                                    <div class="main-menu">
+                                        <nav id="mobile-menu">
+                                            <ul>
+                                                <li class="has-dropdown active">
+                                                    <a href="#home">Home</a>
+                                                </li>
+                                                <li class="has-dropdown">
+                                                    <a href="#about">About Us</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#menu">Menu</a>
+                                                </li>
+                                                <li class="has-dropdown">
+                                                    <a href="#chefs">Chefs</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#blog">Blog</a>
+                                                </li>
+                                                <li>
+                                                    <a href="#contact">Contact Us</a>
+                                                </li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="header-right d-flex justify-content-end align-items-center">
+                                <a href="#0" class="search-trigger search-icon"><i class="fal fa-search"></i></a>
+                                <div class="header__cart">
+                                    <a href="#"> <i class="fa-sharp fa-regular fa-cart-shopping"></i> </a>
+                                </div>
+                                <a class="theme-btn" href="#order">ORDER NOW <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                                <div class="header__hamburger d-xl-block my-auto">
+                                    <div class="sidebar__toggle">
+                                        <i class="fas fa-bars"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Overlay -->
+    <div class="search-wrap">
+        <div class="search-inner">
+            <i class="fas fa-times search-close" id="search-close"></i>
+            <div class="search-cell">
+                <form method="get">
+                    <div class="search-field-holder">
+                        <input type="search" class="main-search-input" placeholder="Search for dishes...">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Banner Section -->
+    <section class="banner-section fix" id="home">
+        <div class="slider-area">
+            <div class="swiper banner-slider swiper-fade">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="banner-wrapper style1" style="background-image: url('https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg');">
+                            <div class="banner-container">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12 col-xxl-6">
+                                            <div class="banner-title-area">
+                                                <div class="banner-style1">
+                                                    <div class="section-title">
+                                                        <h6 class="sub-title">WELCOME TO FRESHEAT</h6>
+                                                        <h1 class="title">
+                                                            DELICIOUS & FRESH FOOD
+                                                        </h1>
+                                                        <a class="theme-btn" href="#order">ORDER NOW <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-xl-6 d-none d-xxl-block">
+                                            <div class="banner-thumb-area">
+                                                <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg" alt="food-image">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="banner-wrapper style1" style="background-image: url('https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg');">
+                            <div class="banner-container">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-12 col-xxl-6">
+                                            <div class="banner-title-area">
+                                                <div class="banner-style1">
+                                                    <div class="section-title">
+                                                        <h6 class="sub-title">PREMIUM QUALITY</h6>
+                                                        <h1 class="title">
+                                                            BEST RESTAURANT IN TOWN
+                                                        </h1>
+                                                        <a class="theme-btn" href="#menu">VIEW MENU <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-xl-6 d-none d-xxl-block">
+                                            <div class="banner-thumb-area">
+                                                <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg" alt="food-image">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Food Items -->
+    <section class="best-food-items-section fix section-padding bg-color2">
+        <div class="best-food-wrapper">
+            <div class="container">
+                <div class="title-area">
+                    <div class="sub-title text-center">
+                    </div>
+                    <h2 class="title text-center">
+                        Popular Food Items
+                    </h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="single-food-items">
+                            <div class="item-thumb">
+                                <img src="https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg" alt="Pizza">
+                            </div>
+                            <div class="item-content">
+                                <a href="#">
+                                    <h3>Chicken Pizza</h3>
+                                </a>
+                                <div class="text">Delicious pizza with fresh chicken</div>
+                                <h6>$26.99</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="single-food-items">
+                            <div class="item-thumb">
+                                <img src="https://images.pexels.com/photos/3727250/pexels-photo-3727250.jpeg" alt="Burger">
+                            </div>
+                            <div class="item-content">
+                                <a href="#">
+                                    <h3>Fresh Drink</h3>
+                                </a>
+                                <div class="text">Juicy Drink with chocolate</div>
+                                <h6>$18.99</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="single-food-items">
+                            <div class="item-thumb">
+                                <img src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg" alt="Pasta">
+                            </div>
+                            <div class="item-content">
+                                <a href="#">
+                                    <h3>Italian Pasta</h3>
+                                </a>
+                                <div class="text">Fresh pasta with special sauce</div>
+                                <h6>$22.99</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="single-food-items">
+                            <div class="item-thumb">
+                                <img src="https://images.pexels.com/photos/2097090/pexels-photo-2097090.jpeg" alt="Salad">
+                            </div>
+                            <div class="item-content">
+                                <a href="#">
+                                    <h3>Fresh Salad</h3>
+                                </a>
+                                <div class="text">Healthy salad with vegetables</div>
+                                <h6>$14.99</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <div class="offer-section fix bg-color2">
+        <div class="offer-wrapper">
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="offer-card style1">
+                            <div class="offer-content">
+                                <h6>THIS WEEK SPECIAL</h6>
+                                <h3>SPICY FRIED CHICKEN</h3>
+                                <p>Limited Time Offer</p>
+                                <a href="#order" class="theme-btn">ORDER NOW <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                            </div>
+                            <div class="offer-thumb">
+                                <img src="https://images.pexels.com/photos/60616/fried-chicken-chicken-fried-crunchy-60616.jpeg" alt="Chicken">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="offer-card style1">
+                            <div class="offer-content">
+                                <h6>WELCOME TO FRESHEAT</h6>
+                                <h3>TODAY SPECIAL FOOD</h3>
+                                <p>Limited Time Offer</p>
+                                <a href="#order" class="theme-btn">ORDER NOW <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                            </div>
+                            <div class="offer-thumb">
+                                <img src="https://images.pexels.com/photos/4518645/pexels-photo-4518645.jpeg" alt="Special">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="offer-card style1">
+                            <div class="offer-content">
+                                <h6>THIS WEEK SPECIAL</h6>
+                                <h3>SPECIAL CHICKEN ROLL</h3>
+                                <p>Limited Time Offer</p>
+                                <a href="#order" class="theme-btn">ORDER NOW <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                            </div>
+                            <div class="offer-thumb">
+                                <img src="https://images.pexels.com/photos/2347311/pexels-photo-2347311.jpeg" alt="Roll">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Us Section -->
+    <section class="about-us-section fix section-padding" id="about">
+        <div class="about-wrapper style1">
+            <div class="container">
+                <div class="about-us">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="title-area text-center">
+                                <div class="sub-title text-center">
+                                </div>
+                                <h2 class="title">
+                                    Variety of flavours from American cuisine
+                                </h2>
+                                <div class="text">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution.</div>
+                                <div class="btn-wrapper">
+                                    <a class="theme-btn" href="#menu">VIEW MENU <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Dishes -->
+    <section class="popular-dishes-section fix section-padding" id="menu">
+        <div class="popular-dishes-wrapper style1">
+            <div class="container">
+                <div class="title-area text-center">
+                    <div class="sub-title text-center">
+                    </div>
+                    <h2 class="title">
+                        Best Selling Dishes
+                    </h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="dishes-card style1">
+                            <div class="dishes-thumb">
+                                <img src="https://bing.com/th?id=OSK.a585b3ad5532acbe464535d4ded678af" alt="Fried Rice">
+                            </div>
+                            <a href="#">
+                                <h3>Chicken Fried Rice</h3>
+                            </a>
+                            <p>Special recipe with fresh ingredients</p>
+                            <h6>$24.99</h6>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="dishes-card style1">
+                            <div class="dishes-thumb">
+                                <img src="https://images.pexels.com/photos/1437267/pexels-photo-1437267.jpeg" alt="Pasta">
+                            </div>
+                            <a href="#">
+                                <h3>Chinese Pasta</h3>
+                            </a>
+                            <p>Delicious pasta with special sauce</p>
+                            <h6>$18.99</h6>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="dishes-card style1">
+                            <div class="dishes-thumb">
+                                <img src="https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg" alt="Pizza">
+                            </div>
+                            <a href="#">
+                                <h3>Chicken Pizza</h3>
+                            </a>
+                            <p>Fresh chicken pizza with cheese</p>
+                            <h6>$22.99</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="btn-wrapper text-center">
+                    <a class="theme-btn" href="#menu">VIEW ALL ITEMS <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section fix">
+        <div class="cta-wrapper style1 section-padding">
+            <div class="container">
+                <div class="cta-wrap style1">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6">
+                            <div class="cta-content">
+                                <h6>WELCOME TO FRESHEAT</h6>
+                                <h3>TODAY SPECIAL FOOD</h3>
+                                <p>Limited Time Offer</p>
+                                <a class="theme-btn" href="#order">ORDER NOW <i class="fa-sharp fa-regular fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="cta-thumb">
+                                <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg" alt="Special Food">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Menu with Tabs -->
+    <section class="food-menu-section fix section-padding">
+        <div class="food-menu-wrapper style1">
+            <div class="container">
+                <div class="food-menu-tab-wrapper style-bg">
+                    <div class="title-area text-center">
+                        <div class="sub-title text-center">
+                        </div>
+                        <h2 class="title">
+                            Fresheat Foods Menu
+                        </h2>
+                    </div>
+                    
+                    <div class="food-menu-tab">
+                        <ul class="nav nav-pills mb-3 justify-content-center" id="pills-tab" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="pills-FastFood-tab" data-bs-toggle="pill" data-bs-target="#pills-FastFood" type="button" role="tab" aria-controls="pills-FastFood" aria-selected="true">Fast Food</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-drinkJuice-tab" data-bs-toggle="pill" data-bs-target="#pills-drinkJuice" type="button" role="tab" aria-controls="pills-drinkJuice" aria-selected="false">Drink & Juice</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="pills-chickenPizza-tab" data-bs-toggle="pill" data-bs-target="#pills-chickenPizza" type="button" role="tab" aria-controls="pills-chickenPizza" aria-selected="false">Chicken Pizza</button>
+                            </li>
+                        </ul>
+                        <div class="tab-content" id="pills-tabContent">
+                            <div class="tab-pane fade show active" id="pills-FastFood" role="tabpanel" aria-labelledby="pills-FastFood-tab" tabindex="0">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <div class="single-menu-items d-flex justify-content-between">
+                                            <div class="details">
+                                                <h3>Chinese Pasta</h3>
+                                                <p>Special recipe with fresh vegetables</p>
+                                            </div>
+                                            <h6>$15.99</h6>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="single-menu-items d-flex justify-content-between">
+                                            <div class="details">
+                                                <h3>Chicken Fried Rice</h3>
+                                                <p>Delicious fried rice with chicken</p>
+                                            </div>
+                                            <h6>$25.99</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-drinkJuice" role="tabpanel" aria-labelledby="pills-drinkJuice-tab" tabindex="0">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <div class="single-menu-items d-flex justify-content-between">
+                                            <div class="details">
+                                                <h3>Fresh Orange Juice</h3>
+                                                <p>Freshly squeezed orange juice</p>
+                                            </div>
+                                            <h6>$5.99</h6>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="single-menu-items d-flex justify-content-between">
+                                            <div class="details">
+                                                <h3>Mango Shake</h3>
+                                                <p>Fresh mango shake</p>
+                                            </div>
+                                            <h6>$6.99</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="pills-chickenPizza" role="tabpanel" aria-labelledby="pills-chickenPizza-tab" tabindex="0">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <div class="single-menu-items d-flex justify-content-between">
+                                            <div class="details">
+                                                <h3>Chicken BBQ Pizza</h3>
+                                                <p>BBQ chicken pizza</p>
+                                            </div>
+                                            <h6>$24.99</h6>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="single-menu-items d-flex justify-content-between">
+                                            <div class="details">
+                                                <h3>Spicy Chicken Pizza</h3>
+                                                <p>Spicy chicken pizza</p>
+                                            </div>
+                                            <h6>$26.99</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chefs Section -->
+    <section class="chefe-section fix section-padding" id="chefs">
+        <div class="chefe-wrapper style1">
+            <div class="container">
+                <div class="title-area text-center">
+                    <div class="sub-title text-center">
+                    </div>
+                    <h2 class="title">
+                        Meet Our Expert Chefs
+                    </h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="chefe-card style1 text-center">
+                            <div class="chefe-thumb">
+                                <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg" alt="Chef 1">
+                            </div>
+                            <div class="chefe-content">
+                                <a href="#">
+                                    <h3>Ralph Edwards</h3>
+                                </a>
+                                <p>Head Chef</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="chefe-card style1 text-center">
+                            <div class="chefe-thumb">
+                                <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg" alt="Chef 2">
+                            </div>
+                            <div class="chefe-content">
+                                <a href="#">
+                                    <h3>Leslie Alexander</h3>
+                                </a>
+                                <p>Sous Chef</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="chefe-card style1 text-center">
+                            <div class="chefe-thumb">
+                                <img src="https://images.pexels.com/photos/3777946/pexels-photo-3777946.jpeg" alt="Chef 3">
+                            </div>
+                            <div class="chefe-content">
+                                <a href="#">
+                                    <h3>Ronald Richards</h3>
+                                </a>
+                                <p>Pastry Chef</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section section-padding fix" id="blog">
+        <div class="blog-wrapper style1">
+            <div class="container">
+                <div class="title-area text-center">
+                    <div class="sub-title text-center">
+                    </div>
+                    <h2 class="title">
+                        Our Latest Food News
+                    </h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="blog-card style1">
+                            <div class="blog-thumb">
+                                <img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg" alt="Blog 1">
+                            </div>
+                            <div class="blog-content">
+                                <div class="blog-meta">
+                                    <span><i class="far fa-calendar"></i> Dec 15, 2023</span>
+                                    <span><i class="far fa-user"></i> By Admin</span>
+                                </div>
+                                <a href="#">
+                                    <h4>Fast Food Frenzy:Irresistible Bites</h4>
+                                </a>
+                                <a href="#" class="link-btn">
+                                    Read More <i class="fa-solid fa-arrow-right-long"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="blog-card style1">
+                            <div class="blog-thumb">
+                                <img src="https://images.pexels.com/photos/376464/pexels-photo-376464.jpeg" alt="Blog 2">
+                            </div>
+                            <div class="blog-content">
+                                <div class="blog-meta">
+                                    <span><i class="far fa-calendar"></i> Dec 17, 2023</span>
+                                    <span><i class="far fa-user"></i> By Admin</span>
+                                </div>
+                                <a href="#">
+                                    <h4>Sweet Treats to Brighten your Day</h4>
+                                </a>
+                                <a href="#" class="link-btn">
+                                    Read More <i class="fa-solid fa-arrow-right-long"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="blog-card style1">
+                            <div class="blog-thumb">
+                                <img src="https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg" alt="Blog 3">
+                            </div>
+                            <div class="blog-content">
+                                <div class="blog-meta">
+                                    <span><i class="far fa-calendar"></i> Dec 25, 2023</span>
+                                    <span><i class="far fa-user"></i> By Admin</span>
+                                </div>
+                                <a href="#">
+                                    <h4>Quick Cravings: Fast Food Delights</h4>
+                                </a>
+                                <a href="#" class="link-btn">
+                                    Read More <i class="fa-solid fa-arrow-right-long"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section bg-dark text-white" id="contact">
+        <div class="footer-widgets-wrapper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="single-footer-widget">
+                            <div class="widget-head">
+                                
+                            </div>
+                            <div class="footer-content">
+                                <p>
+                                    Phasellus ultricies aliquam volutpat ullamcorper laoreet neque, a lacinia curabitur lacinia mollis
+                                </p>
+                                <div class="social-icon d-flex align-items-center mt-3">
+                                    <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fab fa-youtube"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="single-footer-widget">
+                            <div class="widget-head">
+                                <h4>Quick Links</h4>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <a href="#about">
+                                        <i class="fas fa-chevron-right me-2"></i>
+                                        About Us
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#menu">
+                                        <i class="fas fa-chevron-right me-2"></i>
+                                        Our Menu
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#chefs">
+                                        <i class="fas fa-chevron-right me-2"></i>
+                                        Our Chefs
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#contact">
+                                        <i class="fas fa-chevron-right me-2"></i>
+                                        Contact Us
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="single-footer-widget">
+                            <div class="widget-head">
+                                <h4>Contact Info</h4>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <i class="fas fa-map-marker-alt me-2"></i>
+                                    4648 Rocky Road Philadelphia
+                                </li>
+                                <li class="mb-2">
+                                    <i class="fas fa-phone me-2"></i>
+                                    +88 0123 654 99
+                                </li>
+                                <li class="mb-2">
+                                    <i class="fas fa-envelope me-2"></i>
+                                    info@fresheat.com
+                                </li>
+                                <li>
+                                    <i class="fas fa-clock me-2"></i>
+                                    Mon-Fri: 8am - 4pm
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom py-3">
+            <div class="container">
+                <div class="footer-wrapper d-flex flex-column flex-md-row align-items-center justify-content-between">
+                    <p class="mb-2 mb-md-0">
+                        © All Copyright by <a href="#" class="text-white">Aya Salah</a>
+                    </p>
+                    <ul class="list-unstyled d-flex mb-0">
+                        <li class="me-3">
+                            <a class="text-white" href="#">
+                                Terms & Condition
+                            </a>
+                        </li>
+                        <li>
+                            <a class="text-white" href="#">
+                                Privacy Policy
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.2.0/swiper-bundle.min.js"></script>
+    <script>
+        // Hide preloader after 2 seconds
+        setTimeout(function() {
+            document.getElementById('preloader').style.display = 'none';
+        }, 2000);
+        
+        // Initialize Swiper
+        var swiper = new Swiper('.banner-slider', {
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+        });
+        
+        // Back to Top Button
+        window.addEventListener('scroll', function() {
+            var backTop = document.getElementById('back-top');
+            if (window.scrollY > 300) {
+                backTop.classList.add('show');
+            } else {
+                backTop.classList.remove('show');
+            }
+        });
+        
+        document.getElementById('back-top').addEventListener('click', function() {
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Search Toggle
+        document.querySelector('.search-trigger').addEventListener('click', function() {
+            document.querySelector('.search-wrap').classList.add('active');
+        });
+        
+        document.querySelector('.search-close').addEventListener('click', function() {
+            document.querySelector('.search-wrap').classList.remove('active');
+        });
+        
+        // Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.querySelector('.search-wrap').classList.remove('active');
+                }
+            });
+        });
+        
+        // Mobile Menu Toggle
+        document.querySelector('.sidebar__toggle').addEventListener('click', function() {
+            const nav = document.querySelector('#mobile-menu ul');
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+        });
+        
+        // Initialize all tooltips
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+            return new bootstrap.Tooltip(tooltipTriggerEl)
+        });
+    </script>
+</body>
+</html>
